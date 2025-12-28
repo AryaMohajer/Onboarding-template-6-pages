@@ -1,0 +1,30 @@
+# Xcode
+.DS_Store
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+*.xcworkspace/*
+!*.xcworkspace/contents.xcworkspacedata
+!*.xcworkspace/xcshareddata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+*.swiftpm
+
+# CocoaPods
+Pods/
+
+# User-specific
+*.xcuserstate
+*.xcuserdatad
+project.xcworkspace/xcuserdata/
+
+# Build
+build/
+DerivedData/
+
+# Other
+*.swp
+*~.nib
+
